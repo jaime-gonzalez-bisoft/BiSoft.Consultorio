@@ -17,9 +17,9 @@ namespace BiSoft.Consultorio.Dominio.Services
             _logger = logger;
             _pacienteRepository = pacienteRepository;
         }
-        public async Task<Paciente> RegistrarPaciente(string nombre, string condicion)
+        public async Task<Paciente> RegistrarPaciente(string nombre)
         {
-            var paciente = new Paciente(nombre, condicion);
+            var paciente = new Paciente(nombre);
             await _pacienteRepository.RegistrarPaciente(paciente);
             await _pacienteRepository.GuardarCambios();
             _logger.LogInformation("Paciente registrado: {PacienteNombre}", paciente.Nombre);

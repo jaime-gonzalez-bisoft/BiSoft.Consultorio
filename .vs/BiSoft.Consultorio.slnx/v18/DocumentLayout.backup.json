@@ -1,16 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{C0BFB1B7-8D64-68BD-191E-9927C65E9C0E}|BiSoft.Consultorio.Dominio\\BiSoft.Consultorio.Dominio.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.dominio\\entidades\\base\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0BFB1B7-8D64-68BD-191E-9927C65E9C0E}|BiSoft.Consultorio.Dominio\\BiSoft.Consultorio.Dominio.csproj|solutionrelative:bisoft.consultorio.dominio\\entidades\\base\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{820429AD-0129-7982-2592-FB79353998C6}|BiSoft.Consultorio.Test\\BiSoft.Consultorio.Test.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{820429AD-0129-7982-2592-FB79353998C6}|BiSoft.Consultorio.Test\\BiSoft.Consultorio.Test.csproj|solutionrelative:bisoft.consultorio.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -18,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -35,32 +26,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Persona.cs",
-              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Dominio\\Entidades\\Base\\Persona.cs",
-              "RelativeDocumentMoniker": "BiSoft.Consultorio.Dominio\\Entidades\\Base\\Persona.cs",
-              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Dominio\\Entidades\\Base\\Persona.cs",
-              "RelativeToolTip": "BiSoft.Consultorio.Dominio\\Entidades\\Base\\Persona.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T15:36:20.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UnitTest1.cs",
-              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Test\\UnitTest1.cs",
-              "RelativeDocumentMoniker": "BiSoft.Consultorio.Test\\UnitTest1.cs",
-              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Test\\UnitTest1.cs",
-              "RelativeToolTip": "BiSoft.Consultorio.Test\\UnitTest1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T15:35:47.991Z",
-              "EditorCaption": ""
             }
           ]
         }
