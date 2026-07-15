@@ -23,5 +23,23 @@ namespace BiSoft.Consultorio.Aplicacion.Services
             _logger.LogInformation("Paciente registrado: {PacienteNombre}", paciente.Nombre);
             return paciente.Adapt<RegistrarPacienteResponse>();
         }
+        public async Task<ConsultarPacienteResponse> ConsultarPaciente(Guid pacienteId)
+        {
+            var paciente = await _pacienteDomainService.ObtenerPaciente(pacienteId);
+            _logger.LogInformation("Paciente obtenido con id {PacienteId}: ", paciente.Id);
+            return paciente.Adapt<ConsultarPacienteResponse>();
+        }
+        public async Task<ActualizarPacienteResponse> ActualizarPaciente(Guid pacienteId, string nombre)
+        {
+            var paciente = await _pacienteDomainService.ActualizarPaciente(pacienteId, nombre);
+            _logger.LogInformation("Paciente actualizado con id: {pacienteId}", pacienteId);
+            return paciente.Adapt<ActualizarPacienteResponse>();
+        }
+        public async Task<EliminarPacienteResponse> EliminarPaciente(Guid pacienteId)
+        {
+            var doctor = await _pacienteDomainService.EliminarPaciente(pacienteId);
+            _logger.LogInformation("Doctor eliminado con id: {doctorId}", pacienteId);
+            return doctor.Adapt<EliminarPacienteResponse>();
+        }
     }
 }

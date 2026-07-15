@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="BiSfot.Consultorio.Api/BiSfot.Consultorio.Api.csproj" Id="b558ae37-477e-485e-aecb-4f87dea6ab1e" />
   <Project Path="BiSoft.Consultorio.Aplicacion/BiSoft.Consultorio.Aplicacion.csproj" Id="142b1a34-2124-40bc-99d8-03c19854068b" />
   <Project Path="BiSoft.Consultorio.Dominio/BiSoft.Consultorio.Dominio.csproj" />
   <Project Path="BiSoft.Consultorio.Infraestructura/BiSoft.Consultorio.Infraestructura.csproj" Id="17b7bb00-5698-4c76-9f29-c585f9540fe1" />

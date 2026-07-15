@@ -2,6 +2,7 @@
 using BiSoft.Consultorio.Dominio.Repositories;
 using Microsoft.Extensions.Logging;
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
@@ -35,14 +36,23 @@ namespace BiSoft.Consultorio.Dominio.Services
         }
         public async Task<Paciente> ObtenerPaciente(Guid pacienteId)
         {
-            var paciente = await _pacienteRepository.ObtenerPaciente(pacienteId) ?? throw new Exception($"No se encontro el paciente con id {pacienteId}");
+            var paciente = await _pacienteRepository.ObtenerPaciente(pacienteId) ?? throw new KeyNotFoundException($"No se encontro el paciente con id {pacienteId}");
             _logger.LogInformation("Paciente obtenido: {PacienteNombre}", paciente.Nombre);
             return paciente;
         }
-        public IQueryable<Paciente> ConsultarPacientes()
+        public IQueryable<Paciente> ConsultarPaciente(Guid pacienteId)
         {
             var pacientes = _pacienteRepository.ConsultarPaciente();
             _logger.LogInformation("Consulta de pacientes realizada.");
             return pacientes;
         }
+        public async Task<Paciente> EliminarPaciente(Guid pacienteId)
+        {
+            var paciente = await ObtenerPaciente(pacienteId);
+            await _pacienteRepository.EliminarPaciente(paciente);
+            await _pacienteRepository.GuardarCambios();
+            _logger.LogInformation("Paciente eliminado: {PacienteNombre}", paciente.Nombre);
+            return paciente;
+        }
+    }
 }

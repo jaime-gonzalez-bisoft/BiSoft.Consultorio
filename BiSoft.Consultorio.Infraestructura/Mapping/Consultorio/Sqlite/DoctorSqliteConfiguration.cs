@@ -17,18 +17,18 @@ namespace BiSoft.Consultorio.Infraestructura.Mapping.Consultorio.Sqlite
 
             builder.Property(d => d.Id)
                 .HasColumnName("Id")
-                .HasColumnType("UNIQUEIDENTIFIER")
+                .HasColumnType("TEXT")
                 .IsRequired();
 
             builder.Property(d => d.Nombre)
                 .HasColumnName("Nombre")
-                .HasColumnType("NVARCHAR")
+                .HasColumnType("TEXT")
                 .HasMaxLength(100)
                 .IsRequired();
 
             builder.Property(d => d.Especialidad)
                 .HasColumnName("Especialidad")
-                .HasColumnType("NVARCHAR")
+                .HasColumnType("TEXT")
                 .HasMaxLength(100)
                 .IsRequired();
         }

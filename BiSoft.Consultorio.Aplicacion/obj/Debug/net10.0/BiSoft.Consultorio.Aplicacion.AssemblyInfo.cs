@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BiSoft.Consultorio.Aplicacion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f2f35d98231c8fc552e7378b000959e877366d7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d19d9c26e732940e52bfe027c07f0ec036830c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("BiSoft.Consultorio.Aplicacion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BiSoft.Consultorio.Aplicacion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

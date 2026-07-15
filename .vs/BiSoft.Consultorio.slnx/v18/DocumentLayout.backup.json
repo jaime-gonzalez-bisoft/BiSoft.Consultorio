@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.infraestructura\\repositories\\consultorio\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|solutionrelative:bisoft.consultorio.infraestructura\\repositories\\consultorio\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +35,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\DoctorRepository.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\DoctorRepository.cs",
+              "RelativeToolTip": "BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\DoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T18:52:05.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Program.cs",
+              "RelativeToolTip": "BiSfot.Consultorio.Api\\Program.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswLsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T16:01:58.919Z",
+              "EditorCaption": ""
             }
           ]
         }

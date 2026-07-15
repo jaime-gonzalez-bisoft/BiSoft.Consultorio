@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace BiSoft.Consultorio.Aplicacion.DTOs.Doctor
+﻿namespace BiSoft.Consultorio.Aplicacion.DTOs.Doctor
 {
     public class RegistrarDoctorResponse
     {

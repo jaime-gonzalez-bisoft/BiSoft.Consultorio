@@ -13,5 +13,6 @@ namespace BiSoft.Consultorio.Dominio.Repositories
         Task GuardarCambios();
         Task<Paciente?> ObtenerPaciente(Guid pacienteId);
         IQueryable<Paciente?> ConsultarPaciente();
+        Task EliminarPaciente(Paciente paciente);
     }
 }

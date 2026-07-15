@@ -1,0 +1,6 @@
+@BiSfot.Consultorio.Api_HostAddress = http://localhost:5226
+
+GET {{BiSfot.Consultorio.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
