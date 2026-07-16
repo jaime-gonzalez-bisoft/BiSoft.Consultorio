@@ -2,9 +2,6 @@
 using BiSoft.Consultorio.Dominio.Services;
 using Mapster;
 using Microsoft.Extensions.Logging;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace BiSoft.Consultorio.Aplicacion.Services
 {

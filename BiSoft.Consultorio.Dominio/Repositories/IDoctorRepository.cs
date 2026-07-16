@@ -1,8 +1,6 @@
 ﻿using BiSoft.Consultorio.Dominio.Entidades;
 using System;
-using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 using System.Threading.Tasks;
 
 namespace BiSoft.Consultorio.Dominio.Repositories
@@ -13,6 +11,5 @@ namespace BiSoft.Consultorio.Dominio.Repositories
         Task GuardarCambios();
         Task<Doctor?> ObtenerDoctor(Guid doctorId);
         IQueryable<Doctor?> ConsultarDoctor();
-        Task EliminarDoctor(Doctor doctor);
     }
 }

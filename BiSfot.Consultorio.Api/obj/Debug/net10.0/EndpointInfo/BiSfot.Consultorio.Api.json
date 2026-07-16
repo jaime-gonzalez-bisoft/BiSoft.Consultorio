@@ -1,24 +1,17 @@
 {
-  "openapi": "3.1.1",
+  "openapi": "3.0.4",
   "info": {
-    "title": "BiSfot.Consultorio.Api | v1",
-    "version": "1.0.0"
+    "title": "BiSfot.Consultorio.Api",
+    "version": "1.0"
   },
-  "servers": [
-    {
-      "url": "https://localhost:7034"
-    },
-    {
-      "url": "http://localhost:5226"
-    }
-  ],
   "paths": {
     "/api/doctores/{doctorId}": {
       "get": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Doctores"
         ],
         "summary": "Consultar Doctor",
+        "description": "Consulta la informacion de un doctor por su ID",
         "operationId": "Consultar Doctor",
         "parameters": [
           {
@@ -33,15 +26,23 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultarDoctorResponse"
+                }
+              }
+            }
           }
         }
       },
       "put": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Doctores"
         ],
         "summary": "Actualizar Doctor",
+        "description": "Actualiza la información de un doctor por su ID",
         "operationId": "Actualizar Doctor",
         "parameters": [
           {
@@ -66,15 +67,23 @@
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarDoctorResponse"
+                }
+              }
+            }
           }
         }
       },
       "delete": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Doctores"
         ],
         "summary": "Eliminar Doctor",
+        "description": "Elimina un doctor existente por su ID",
         "operationId": "Eliminar Doctor",
         "parameters": [
           {
@@ -88,8 +97,15 @@
           }
         ],
         "responses": {
-          "200": {
-            "description": "OK"
+          "204": {
+            "description": "No Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EliminarDoctorResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -97,9 +113,10 @@
     "/api/doctores": {
       "post": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Doctores"
         ],
         "summary": "Registrar Doctor",
+        "description": "Registra un nuevo doctor en el sistema.",
         "operationId": "Registrar Doctor",
         "requestBody": {
           "content": {
@@ -112,8 +129,15 @@
           "required": true
         },
         "responses": {
-          "200": {
-            "description": "OK"
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RegistrarDoctorResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -121,9 +145,10 @@
     "/api/pacientes/{pacienteId}": {
       "get": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Pacientes"
         ],
         "summary": "Consultar Paciente",
+        "description": "Consulta la informacion de un paciente por su ID",
         "operationId": "Consultar Paciente",
         "parameters": [
           {
@@ -138,15 +163,23 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultarPacienteResponse"
+                }
+              }
+            }
           }
         }
       },
       "put": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Pacientes"
         ],
         "summary": "Actualizar Paciente",
+        "description": "Actualiza la información de un paciente por su ID",
         "operationId": "Actualizar Paciente",
         "parameters": [
           {
@@ -171,15 +204,23 @@
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarPacienteResponse"
+                }
+              }
+            }
           }
         }
       },
       "delete": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Pacientes"
         ],
         "summary": "Eliminar Paciente",
+        "description": "Elimina un paciente existente por su ID",
         "operationId": "Eliminar Paciente",
         "parameters": [
           {
@@ -193,8 +234,15 @@
           }
         ],
         "responses": {
-          "200": {
-            "description": "OK"
+          "204": {
+            "description": "No Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EliminarPacienteResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -202,9 +250,10 @@
     "/api/pacientes": {
       "post": {
         "tags": [
-          "BiSfot.Consultorio.Api"
+          "Pacientes"
         ],
         "summary": "Registrar Paciente",
+        "description": "Registra un nuevo paciente en el sistema.",
         "operationId": "Registrar Paciente",
         "requestBody": {
           "content": {
@@ -217,8 +266,152 @@
           "required": true
         },
         "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RegistrarPacienteResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/salas/{salaId}": {
+      "get": {
+        "tags": [
+          "Salas"
+        ],
+        "summary": "Consultar Sala",
+        "description": "Consulta la informacion de una sala por su ID",
+        "operationId": "Consultar Sala",
+        "parameters": [
+          {
+            "name": "salaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultarSalaResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Salas"
+        ],
+        "summary": "Actualizar Sala",
+        "description": "Actualiza la información de una sala por su ID",
+        "operationId": "Actualizar Sala",
+        "parameters": [
+          {
+            "name": "salaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarSalaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarSalaResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Salas"
+        ],
+        "summary": "Eliminar Sala",
+        "description": "Elimina una sala existente por su ID",
+        "operationId": "Eliminar Sala",
+        "parameters": [
+          {
+            "name": "salaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EliminarSalaResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/salas": {
+      "post": {
+        "tags": [
+          "Salas"
+        ],
+        "summary": "Registrar Sala",
+        "description": "Registra una nueva sala en el sistema.",
+        "operationId": "Registrar Sala",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistrarSalaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RegistrarSalaResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -230,45 +423,268 @@
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "especialidad": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
+      },
+      "ActualizarDoctorResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "especialidad": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
       },
       "ActualizarPacienteRequest": {
         "type": "object",
         "properties": {
           "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ActualizarPacienteResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ActualizarSalaRequest": {
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ActualizarSalaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsultarDoctorResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "especialidad": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsultarPacienteResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ConsultarSalaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EliminarDoctorResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "especialidad": {
+            "type": "string",
+            "nullable": true
+          },
+          "estado": {
             "type": "string"
           }
-        }
+        },
+        "additionalProperties": false
+      },
+      "EliminarPacienteResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EliminarSalaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
       },
       "RegistrarDoctorRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "especialidad": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
+      },
+      "RegistrarDoctorResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "especialidad": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
       },
       "RegistrarPacienteRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
+      },
+      "RegistrarPacienteResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegistrarSalaRequest": {
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegistrarSalaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
       }
     }
   },
   "tags": [
     {
-      "name": "BiSfot.Consultorio.Api"
+      "name": "Doctores"
+    },
+    {
+      "name": "Pacientes"
+    },
+    {
+      "name": "Salas"
     }
   ]
 }

@@ -1,8 +1,8 @@
 [
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_2",
-    "RelativePath": "api/doctores",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Doctores.RegistrarDoctor\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRegistrarDoctor\u003Eb__1_0",
+    "RelativePath": "api/doctores/",
     "HttpMethod": "POST",
     "IsController": false,
     "Order": 0,
@@ -15,17 +15,23 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
-        "StatusCode": 200
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Doctor.RegistrarDoctorResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
       }
     ],
+    "Tags": [
+      "Doctores"
+    ],
     "EndpointName": "Registrar Doctor",
+    "Description": "Registra un nuevo doctor en el sistema.",
     "Summary": "Registrar Doctor"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_1",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Doctores.ConsultarDoctor\u002B\u003C\u003Ec",
+    "Method": "\u003CMapConsultarDoctor\u003Eb__1_0",
     "RelativePath": "api/doctores/{doctorId}",
     "HttpMethod": "GET",
     "IsController": false,
@@ -39,17 +45,23 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Doctor.ConsultarDoctorResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
         "StatusCode": 200
       }
     ],
+    "Tags": [
+      "Doctores"
+    ],
     "EndpointName": "Consultar Doctor",
+    "Description": "Consulta la informacion de un doctor por su ID",
     "Summary": "Consultar Doctor"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_3",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Doctores.ActualizarDoctor\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarDoctor\u003Eb__1_0",
     "RelativePath": "api/doctores/{doctorId}",
     "HttpMethod": "PUT",
     "IsController": false,
@@ -68,17 +80,23 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Doctor.ActualizarDoctorResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
         "StatusCode": 200
       }
     ],
+    "Tags": [
+      "Doctores"
+    ],
     "EndpointName": "Actualizar Doctor",
+    "Description": "Actualiza la informaci\u00F3n de un doctor por su ID",
     "Summary": "Actualizar Doctor"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_4",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Doctores.EliminarDoctor\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEliminarDoctor\u003Eb__1_0",
     "RelativePath": "api/doctores/{doctorId}",
     "HttpMethod": "DELETE",
     "IsController": false,
@@ -92,18 +110,24 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
-        "StatusCode": 200
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Doctor.EliminarDoctorResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 204
       }
     ],
+    "Tags": [
+      "Doctores"
+    ],
     "EndpointName": "Eliminar Doctor",
+    "Description": "Elimina un doctor existente por su ID",
     "Summary": "Eliminar Doctor"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_6",
-    "RelativePath": "api/pacientes",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Pacientes.RegistrarPaciente\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRegistrarPaciente\u003Eb__1_0",
+    "RelativePath": "api/pacientes/",
     "HttpMethod": "POST",
     "IsController": false,
     "Order": 0,
@@ -116,17 +140,23 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
-        "StatusCode": 200
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Paciente.RegistrarPacienteResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
       }
     ],
+    "Tags": [
+      "Pacientes"
+    ],
     "EndpointName": "Registrar Paciente",
+    "Description": "Registra un nuevo paciente en el sistema.",
     "Summary": "Registrar Paciente"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_5",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Pacientes.ConsultarPaciente\u002B\u003C\u003Ec",
+    "Method": "\u003CMapConsultarPaciente\u003Eb__1_0",
     "RelativePath": "api/pacientes/{pacienteId}",
     "HttpMethod": "GET",
     "IsController": false,
@@ -140,17 +170,23 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Paciente.ConsultarPacienteResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
         "StatusCode": 200
       }
     ],
+    "Tags": [
+      "Pacientes"
+    ],
     "EndpointName": "Consultar Paciente",
+    "Description": "Consulta la informacion de un paciente por su ID",
     "Summary": "Consultar Paciente"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_7",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Pacientes.ActualizarPaciente\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarPaciente\u003Eb__0_0",
     "RelativePath": "api/pacientes/{pacienteId}",
     "HttpMethod": "PUT",
     "IsController": false,
@@ -169,17 +205,23 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Paciente.ActualizarPacienteResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
         "StatusCode": 200
       }
     ],
+    "Tags": [
+      "Pacientes"
+    ],
     "EndpointName": "Actualizar Paciente",
+    "Description": "Actualiza la informaci\u00F3n de un paciente por su ID",
     "Summary": "Actualizar Paciente"
   },
   {
-    "ContainingType": "BiSfot.Consultorio.Api.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_8",
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Pacientes.EliminarPaciente\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEliminarPaciente\u003Eb__1_0",
     "RelativePath": "api/pacientes/{pacienteId}",
     "HttpMethod": "DELETE",
     "IsController": false,
@@ -193,12 +235,143 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Paciente.EliminarPacienteResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 204
+      }
+    ],
+    "Tags": [
+      "Pacientes"
+    ],
+    "EndpointName": "Eliminar Paciente",
+    "Description": "Elimina un paciente existente por su ID",
+    "Summary": "Eliminar Paciente"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Salas.RegistrarSala\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRegistrarSala\u003Eb__1_0",
+    "RelativePath": "api/salas/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Sala.RegistrarSalaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Sala.RegistrarSalaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      }
+    ],
+    "Tags": [
+      "Salas"
+    ],
+    "EndpointName": "Registrar Sala",
+    "Description": "Registra una nueva sala en el sistema.",
+    "Summary": "Registrar Sala"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Salas.ConsultarSala\u002B\u003C\u003Ec",
+    "Method": "\u003CMapConsultarSala\u003Eb__1_0",
+    "RelativePath": "api/salas/{salaId}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "salaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Sala.ConsultarSalaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
         "StatusCode": 200
       }
     ],
-    "EndpointName": "Eliminar Paciente",
-    "Summary": "Eliminar Paciente"
+    "Tags": [
+      "Salas"
+    ],
+    "EndpointName": "Consultar Sala",
+    "Description": "Consulta la informacion de una sala por su ID",
+    "Summary": "Consultar Sala"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Salas.ActualizarSala\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarSala\u003Eb__1_0",
+    "RelativePath": "api/salas/{salaId}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "salaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Sala.ActualizarSalaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Sala.ActualizarSalaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Salas"
+    ],
+    "EndpointName": "Actualizar Sala",
+    "Description": "Actualiza la informaci\u00F3n de una sala por su ID",
+    "Summary": "Actualizar Sala"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Salas.EliminarSala\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEliminarSala\u003Eb__1_0",
+    "RelativePath": "api/salas/{salaId}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "salaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Sala.EliminarSalaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 204
+      }
+    ],
+    "Tags": [
+      "Salas"
+    ],
+    "EndpointName": "Eliminar Sala",
+    "Description": "Elimina una sala existente por su ID",
+    "Summary": "Eliminar Sala"
   }
 ]

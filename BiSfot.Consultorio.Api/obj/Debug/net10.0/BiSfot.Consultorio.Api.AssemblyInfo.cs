@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BiSfot.Consultorio.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d19d9c26e732940e52bfe027c07f0ec036830c5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a9c56d91cab7d090d98250221d8da5734d1cf3a")]
 [assembly: System.Reflection.AssemblyProductAttribute("BiSfot.Consultorio.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BiSfot.Consultorio.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

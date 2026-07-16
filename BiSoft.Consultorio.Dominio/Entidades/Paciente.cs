@@ -1,7 +1,4 @@
-﻿using BiSoft.Consultorio.Dominio.Validators.Entidades;
-using BiSoft.Consultorio.Dominio.Validators;
-using System;
-using BiSoft.Consultorio.Dominio.Entidades.Base;
+﻿using BiSoft.Consultorio.Dominio.Entidades.Base;
 
 namespace BiSoft.Consultorio.Dominio.Entidades
 {

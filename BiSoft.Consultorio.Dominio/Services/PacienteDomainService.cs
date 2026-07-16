@@ -4,6 +4,7 @@ using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Numerics;
 using System.Threading.Tasks;
 
 
@@ -49,7 +50,7 @@ namespace BiSoft.Consultorio.Dominio.Services
         public async Task<Paciente> EliminarPaciente(Guid pacienteId)
         {
             var paciente = await ObtenerPaciente(pacienteId);
-            await _pacienteRepository.EliminarPaciente(paciente);
+            paciente.ActualizarStatus(false);
             await _pacienteRepository.GuardarCambios();
             _logger.LogInformation("Paciente eliminado: {PacienteNombre}", paciente.Nombre);
             return paciente;

@@ -48,7 +48,7 @@ namespace BiSoft.Consultorio.Dominio.Services
         public async Task<Doctor> EliminarDoctor(Guid doctorId)
         {
             var doctor = await ObtenerDoctor(doctorId);
-            await _doctorRepository.EliminarDoctor(doctor);
+            doctor.ActualizarStatus(false);
             await _doctorRepository.GuardarCambios();
             _logger.LogInformation("Doctor eliminado: {DoctorNombre}, Especialidad: {DoctorEspecialidad}", doctor.Nombre, doctor.Especialidad);
             return doctor;

@@ -1,10 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using BiSoft.Consultorio.Dominio.Entidades;
-using Microsoft.EntityFrameworkCore.Metadata;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace BiSoft.Consultorio.Infraestructura.Mapping.Consultorio.Sqlite
 {

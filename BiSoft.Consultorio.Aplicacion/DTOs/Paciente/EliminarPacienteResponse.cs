@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace BiSoft.Consultorio.Aplicacion.DTOs.Paciente
+﻿namespace BiSoft.Consultorio.Aplicacion.DTOs.Paciente
 {
     public class EliminarPacienteResponse
     {

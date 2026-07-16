@@ -15,13 +15,7 @@ namespace BiSoft.Consultorio.Infraestructura.Repositories.Consultorio
 
         public IQueryable<Doctor?> ConsultarDoctor()
         {
-            return _context.Doctores;
-        }
-
-        public Task EliminarDoctor(Doctor doctor)
-        {
-            _context.Doctores.Remove(doctor);
-            return Task.CompletedTask;
+            return _context.Doctores.Where(d => d.Status);
         }
 
         public Task GuardarCambios()
@@ -31,7 +25,7 @@ namespace BiSoft.Consultorio.Infraestructura.Repositories.Consultorio
 
         public async Task<Doctor?> ObtenerDoctor(Guid doctorId)
         {
-            return await _context.Doctores.OrderBy(d => d.Id).FirstOrDefaultAsync(d => d.Id == doctorId);
+            return await _context.Doctores.OrderBy(d => d.Id).FirstOrDefaultAsync(d => d.Id == doctorId && d.Status);
         }
 
         public async Task RegistrarDoctor(Doctor doctor)

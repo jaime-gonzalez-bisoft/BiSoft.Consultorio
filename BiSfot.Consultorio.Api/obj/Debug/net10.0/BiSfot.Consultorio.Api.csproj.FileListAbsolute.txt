@@ -75,3 +75,10 @@ C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\obj\De
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\obj\Debug\net10.0\ref\BiSfot.Consultorio.Api.dll
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Serilog.dll
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Serilog.Sinks.SQLite.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Asp.Versioning.Abstractions.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Asp.Versioning.Http.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Asp.Versioning.Mvc.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Asp.Versioning.Mvc.ApiExplorer.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
