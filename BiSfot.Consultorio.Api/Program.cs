@@ -1,25 +1,29 @@
 using BiSfot.Consultorio.Api.Extensions;
+using BiSfot.Consultorio.Api.Extensions.Endpoints;
 using BiSfot.Consultorio.Api.Middlewares;
-using BiSoft.Consultorio.Infraestructura.Contexts;
-using Microsoft.EntityFrameworkCore;
 using Serilog;
 
 namespace BiSfot.Consultorio.Api
 {
-    public class Program
+    public static class Program
     {
+        public const string RATE_LIMITER_POLICY_NAME = "Fixed";
+        public const string CORS_POLICY_NAME = "allowAll";
         public static void Main(string[] args)
         {
             try
             {
                 var builder = WebApplication.CreateBuilder(args);
-                var connetionString = builder.Configuration["DatabaseConnections:Consultorio:ConnectionString"];
+                var rateLimiting = builder.Configuration.GetValue<int>("RateLimiting");
+                var connectionString = builder.Configuration["DatabaseConnections:Consultorio:ConnectionString"];
 
                 // Inyeccion de servicios
-                builder.Services.AddCustomServices();
-
-                // Inyeccion de contectos
-                builder.Services.AddDbContext<ConsultorioContext>(options => options.UseSqlite(connetionString));
+                builder.Services.InyectarServicios()
+                                .InyectarContextos(connectionString)
+                                .ConfigurarSwagger()
+                                .ConfigurarCors()
+                                .ConfigurarHealthChecks(connectionString)
+                                .ConfigurarRateLimiter(rateLimiting);
 
                 // Configuracion del logger
                 Log.Logger = new LoggerConfiguration()
@@ -29,21 +33,7 @@ namespace BiSfot.Consultorio.Api
                         restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Information
                     ).CreateLogger();
                 // Todo: Agregar Serilog: builder.Services.AddSerilog();
-
-                // OpenApi
-                builder.Services.AddEndpointsApiExplorer();
-                builder.Services.AddSwaggerGen();
-
-                // CORS
-                builder.Services.AddCors(options =>
-                {
-                    options.AddPolicy("AllowAll", policy =>
-                    {
-                        policy.AllowAnyOrigin()
-                              .AllowAnyMethod()
-                              .AllowAnyHeader();
-                    });
-                });
+                            
 
                 // Add services to the container.
                 builder.Services.AddAuthorization();
@@ -65,14 +55,18 @@ namespace BiSfot.Consultorio.Api
 
                 app.UseAuthorization();
 
-                app.MapEndpoinds();
+                app.AddHealthChecks(RATE_LIMITER_POLICY_NAME);
+
+                app.MapEndpoints();
                                
                 // OpenApi
                 app.UseSwagger();
                 app.UseSwaggerUI();
 
                 // CORS
-                app.UseCors("AllowAll");
+                app.UseCors(CORS_POLICY_NAME);
+
+                app.UseRateLimiter();
 
                 app.Run();
             }

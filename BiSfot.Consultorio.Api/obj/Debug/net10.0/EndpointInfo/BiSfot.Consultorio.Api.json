@@ -1,9 +1,17 @@
 {
-  "openapi": "3.0.4",
+  "openapi": "3.1.1",
   "info": {
-    "title": "BiSfot.Consultorio.Api",
-    "version": "1.0"
+    "title": "BiSfot.Consultorio.Api | v1",
+    "version": "1.0.0"
   },
+  "servers": [
+    {
+      "url": "https://localhost:7034"
+    },
+    {
+      "url": "http://localhost:5226"
+    }
+  ],
   "paths": {
     "/api/doctores/{doctorId}": {
       "get": {
@@ -34,6 +42,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       },
@@ -75,6 +92,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       },
@@ -106,6 +132,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       }
@@ -138,6 +173,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       }
@@ -171,6 +215,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       },
@@ -212,6 +265,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       },
@@ -243,6 +305,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       }
@@ -275,6 +346,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       }
@@ -308,6 +388,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       },
@@ -349,6 +438,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       },
@@ -380,6 +478,15 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       }
@@ -412,6 +519,346 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      }
+    },
+    "/api/citas/{citaId}": {
+      "get": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Consultar Cita",
+        "description": "Consulta la informacion de una cita por su ID",
+        "operationId": "Consultar Cita",
+        "parameters": [
+          {
+            "name": "citaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConsultarCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Eliminar Cita",
+        "description": "Elimina una cita existente por su ID",
+        "operationId": "Eliminar Cita",
+        "parameters": [
+          {
+            "name": "citaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EliminarCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      }
+    },
+    "/api/citas": {
+      "post": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Registrar Cita",
+        "description": "Registra una nueva cita en el sistema.",
+        "operationId": "Registrar Cita",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistrarCitaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RegistrarCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      }
+    },
+    "/api/citas/{citaId}/fecha": {
+      "put": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Actualizar Fecha Cita",
+        "description": "Actualiza la fecha de una cita por su ID",
+        "operationId": "Actualizar Fecha Cita",
+        "parameters": [
+          {
+            "name": "citaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarFechaCitaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarFechaCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      }
+    },
+    "/api/citas/{citaId}/doctor": {
+      "put": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Actualizar Doctor Cita",
+        "description": "Actualiza el doctor de una cita por su ID",
+        "operationId": "Actualizar Doctor Cita",
+        "parameters": [
+          {
+            "name": "citaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarDoctorCitaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarDoctorCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      }
+    },
+    "/api/citas/{citaId}/diagnostico": {
+      "put": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Actualizar Diagnostico Cita",
+        "description": "Actualiza el diagnostico de una cita por su ID",
+        "operationId": "Actualizar Diagnostico Cita",
+        "parameters": [
+          {
+            "name": "citaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarDiagnosticoCitaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarDiagnosticoCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
+          }
+        }
+      }
+    },
+    "/api/citas/{citaId}/sala": {
+      "put": {
+        "tags": [
+          "Citas"
+        ],
+        "summary": "Actualizar Sala Cita",
+        "description": "Actualiza la sala de una cita por su ID",
+        "operationId": "Actualizar Sala Cita",
+        "parameters": [
+          {
+            "name": "citaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarSalaCitaRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActualizarSalaCitaResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Solicitud incorrecta"
+          },
+          "404": {
+            "description": "No encontrado"
+          },
+          "500": {
+            "description": "Error interno del servidor"
           }
         }
       }
@@ -419,19 +866,58 @@
   },
   "components": {
     "schemas": {
+      "ActualizarDiagnosticoCitaRequest": {
+        "type": "object",
+        "properties": {
+          "diagnostico": {
+            "type": "string"
+          }
+        }
+      },
+      "ActualizarDiagnosticoCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "diagnostico": {
+            "type": "string"
+          }
+        }
+      },
+      "ActualizarDoctorCitaRequest": {
+        "type": "object",
+        "properties": {
+          "doctorId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "ActualizarDoctorCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "doctorId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
       "ActualizarDoctorRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "especialidad": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ActualizarDoctorResponse": {
         "type": "object",
@@ -441,25 +927,42 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "especialidad": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
+      },
+      "ActualizarFechaCitaRequest": {
+        "type": "object",
+        "properties": {
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "ActualizarFechaCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
       },
       "ActualizarPacienteRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ActualizarPacienteResponse": {
         "type": "object",
@@ -469,21 +972,39 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
+      },
+      "ActualizarSalaCitaRequest": {
+        "type": "object",
+        "properties": {
+          "salaId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "ActualizarSalaCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "salaId": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
       },
       "ActualizarSalaRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ActualizarSalaResponse": {
         "type": "object",
@@ -493,11 +1014,37 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
+      },
+      "ConsultarCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "motivo": {
+            "type": "string"
+          },
+          "diagnostico": {
+            "type": "string"
+          },
+          "paciente": {
+            "$ref": "#/components/schemas/ConsultarPacienteResponse"
+          },
+          "doctor": {
+            "$ref": "#/components/schemas/ConsultarDoctorResponse"
+          },
+          "sala": {
+            "$ref": "#/components/schemas/ConsultarSalaResponse"
+          }
+        }
       },
       "ConsultarDoctorResponse": {
         "type": "object",
@@ -507,15 +1054,12 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "especialidad": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ConsultarPacienteResponse": {
         "type": "object",
@@ -525,11 +1069,9 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ConsultarSalaResponse": {
         "type": "object",
@@ -539,11 +1081,37 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
+      },
+      "EliminarCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "motivo": {
+            "type": "string"
+          },
+          "diagnostico": {
+            "type": "string"
+          },
+          "paciente": {
+            "$ref": "#/components/schemas/ConsultarPacienteResponse"
+          },
+          "doctor": {
+            "$ref": "#/components/schemas/ConsultarDoctorResponse"
+          },
+          "sala": {
+            "$ref": "#/components/schemas/ConsultarSalaResponse"
+          }
+        }
       },
       "EliminarDoctorResponse": {
         "type": "object",
@@ -553,18 +1121,12 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "especialidad": {
-            "type": "string",
-            "nullable": true
-          },
-          "estado": {
             "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "EliminarPacienteResponse": {
         "type": "object",
@@ -574,11 +1136,9 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "EliminarSalaResponse": {
         "type": "object",
@@ -588,25 +1148,75 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
+      },
+      "RegistrarCitaRequest": {
+        "type": "object",
+        "properties": {
+          "pacienteId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "doctorId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "salaId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "motivo": {
+            "type": "string"
+          },
+          "diagnostico": {
+            "type": "string"
+          }
+        }
+      },
+      "RegistrarCitaResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "motivo": {
+            "type": "string"
+          },
+          "diagnostico": {
+            "type": "string"
+          },
+          "paciente": {
+            "$ref": "#/components/schemas/ConsultarPacienteResponse"
+          },
+          "doctor": {
+            "$ref": "#/components/schemas/ConsultarDoctorResponse"
+          },
+          "sala": {
+            "$ref": "#/components/schemas/ConsultarSalaResponse"
+          }
+        }
       },
       "RegistrarDoctorRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "especialidad": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "RegistrarDoctorResponse": {
         "type": "object",
@@ -616,25 +1226,20 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "especialidad": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "RegistrarPacienteRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "RegistrarPacienteResponse": {
         "type": "object",
@@ -644,21 +1249,17 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "RegistrarSalaRequest": {
         "type": "object",
         "properties": {
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "RegistrarSalaResponse": {
         "type": "object",
@@ -668,11 +1269,9 @@
             "format": "uuid"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "type": "string"
           }
-        },
-        "additionalProperties": false
+        }
       }
     }
   },
@@ -685,6 +1284,9 @@
     },
     {
       "name": "Salas"
+    },
+    {
+      "name": "Citas"
     }
   ]
 }

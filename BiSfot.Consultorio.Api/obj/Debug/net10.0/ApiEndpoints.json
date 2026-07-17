@@ -1,5 +1,235 @@
 [
   {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.RegistrarCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRegistrarCita\u003Eb__1_0",
+    "RelativePath": "api/citas/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Cita.RegistrarCitaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.RegistrarCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Registrar Cita",
+    "Description": "Registra una nueva cita en el sistema.",
+    "Summary": "Registrar Cita"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.ConsultarCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapConsultarCita\u003Eb__1_0",
+    "RelativePath": "api/citas/{citaId}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "citaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.ConsultarCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Consultar Cita",
+    "Description": "Consulta la informacion de una cita por su ID",
+    "Summary": "Consultar Cita"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.EliminarCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEliminarCita\u003Eb__1_0",
+    "RelativePath": "api/citas/{citaId}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "citaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.EliminarCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 204
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Eliminar Cita",
+    "Description": "Elimina una cita existente por su ID",
+    "Summary": "Eliminar Cita"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.ActualizarDiagnosticoCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarDiagnosticoCita\u003Eb__1_0",
+    "RelativePath": "api/citas/{citaId}/diagnostico",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "citaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Cita.ActualizarDiagnosticoCitaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.ActualizarDiagnosticoCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Actualizar Diagnostico Cita",
+    "Description": "Actualiza el diagnostico de una cita por su ID",
+    "Summary": "Actualizar Diagnostico Cita"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.ActualizarDoctorCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarDoctorCita\u003Eb__1_0",
+    "RelativePath": "api/citas/{citaId}/doctor",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "citaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Cita.ActualizarDoctorCitaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.ActualizarDoctorCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Actualizar Doctor Cita",
+    "Description": "Actualiza el doctor de una cita por su ID",
+    "Summary": "Actualizar Doctor Cita"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.ActualizarFechaCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarFechaCita\u003Eb__1_0",
+    "RelativePath": "api/citas/{citaId}/fecha",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "citaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Cita.ActualizarFechaCitaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.ActualizarFechaCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Actualizar Fecha Cita",
+    "Description": "Actualiza la fecha de una cita por su ID",
+    "Summary": "Actualizar Fecha Cita"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.ActualizarSalaCita\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarSalaCita\u003Eb__1_0",
+    "RelativePath": "api/citas/{citaId}/sala",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "citaId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Cita.ActualizarSalaCitaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Cita.ActualizarSalaCitaResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Citas"
+    ],
+    "EndpointName": "Actualizar Sala Cita",
+    "Description": "Actualiza la sala de una cita por su ID",
+    "Summary": "Actualizar Sala Cita"
+  },
+  {
     "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Doctores.RegistrarDoctor\u002B\u003C\u003Ec",
     "Method": "\u003CMapRegistrarDoctor\u003Eb__1_0",
     "RelativePath": "api/doctores/",

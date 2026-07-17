@@ -82,3 +82,5 @@ C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\De
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\HealthChecks.UI.Client.dll
+C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSfot.Consultorio.Api\bin\Debug\net10.0\HealthChecks.UI.Core.dll

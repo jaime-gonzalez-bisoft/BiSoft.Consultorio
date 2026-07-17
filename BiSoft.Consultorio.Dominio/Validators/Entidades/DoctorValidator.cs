@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace BiSoft.Consultorio.Dominio.Validators.Entidades
+﻿namespace BiSoft.Consultorio.Dominio.Validators.Entidades
 {
     public static class DoctorValidator
     {

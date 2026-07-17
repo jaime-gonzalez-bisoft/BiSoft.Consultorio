@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "xbx9mBMFC20=",
+  "dgSpecHash": "GyexiRynM4o=",
   "success": true,
   "projectFilePath": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj",
   "expectedPackageFiles": [
@@ -8,6 +8,8 @@
     "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\asp.versioning.http\\10.0.0\\asp.versioning.http.10.0.0.nupkg.sha512",
     "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\asp.versioning.mvc\\10.0.0\\asp.versioning.mvc.10.0.0.nupkg.sha512",
     "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\asp.versioning.mvc.apiexplorer\\10.0.0\\asp.versioning.mvc.apiexplorer.10.0.0.nupkg.sha512",
+    "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\aspnetcore.healthchecks.ui.client\\9.0.0\\aspnetcore.healthchecks.ui.client.9.0.0.nupkg.sha512",
+    "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\aspnetcore.healthchecks.ui.core\\9.0.0\\aspnetcore.healthchecks.ui.core.9.0.0.nupkg.sha512",
     "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\mapster\\10.0.10\\mapster.10.0.10.nupkg.sha512",
     "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\mapster.core\\10.0.10\\mapster.core.10.0.10.nupkg.sha512",
     "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",

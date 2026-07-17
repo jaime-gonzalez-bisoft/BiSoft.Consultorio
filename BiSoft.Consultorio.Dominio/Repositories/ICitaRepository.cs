@@ -9,8 +9,10 @@ namespace BiSoft.Consultorio.Dominio.Repositories
     {
         Task RegistrarCita(Cita cita);
         Task GuardarCambios();
-        Task<Cita?> ObtenerCita(Guid citaId);
-        IQueryable<Cita?> ConsultarCita();
-        Task EliminarCita(Cita cita);
+        Task<Cita> ObtenerCita(Guid citaId);
+        IQueryable<Cita> ConsultarCita();
+        Task<bool> ExisteCitaDoctor(Guid doctorId, DateTime fecha, Guid? excluirCitaId = null);
+        Task<bool> ExisteCitaPaciente(Guid pacienteId, DateTime fecha, Guid? excluirCitaId = null);
+        Task<bool> ExisteCitaSala(Guid salaId, DateTime fecha, Guid? excluirCitaId = null);
     }
 }

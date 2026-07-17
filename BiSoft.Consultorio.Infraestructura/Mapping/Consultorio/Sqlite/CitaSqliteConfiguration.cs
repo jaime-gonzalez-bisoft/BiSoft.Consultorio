@@ -25,6 +25,41 @@ namespace BiSoft.Consultorio.Infraestructura.Mapping.Consultorio.Sqlite
                 .WithMany()
                 .HasForeignKey(c => c.SalaId)
                 .OnDelete(DeleteBehavior.Cascade);
+
+            builder.Property(d => d.Id)
+                .HasColumnName("Id")
+                .HasColumnType("TEXT")
+                .IsRequired();
+
+            builder.Property(d => d.Fecha)
+                .HasColumnName("Fecha")
+                .HasColumnType("TEXT")
+                .IsRequired();
+
+            builder.Property(d => d.Motivo)
+                .HasColumnName("Motivo")
+                .HasColumnType("TEXT")
+                .IsRequired();
+
+            builder.Property(d => d.Diagnostico)
+                .HasColumnName("Diagnostico")
+                .HasColumnType("TEXT")
+                .IsRequired();
+
+            builder.Property(d => d.DoctorId)
+                .HasColumnName("DoctorId")
+                .HasColumnType("TEXT")
+                .IsRequired();
+
+            builder.Property(d => d.PacienteId)
+                .HasColumnName("PacienteId")
+                .HasColumnType("TEXT")
+                .IsRequired();
+
+            builder.Property(d => d.SalaId)
+                .HasColumnName("SalaId")
+                .HasColumnType("TEXT")
+                .IsRequired();
         }
     }
 }
