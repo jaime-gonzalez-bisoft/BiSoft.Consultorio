@@ -23,17 +23,8 @@ namespace BiSfot.Consultorio.Api
                                 .ConfigurarSwagger()
                                 .ConfigurarCors()
                                 .ConfigurarHealthChecks(connectionString)
-                                .ConfigurarRateLimiter(rateLimiting);
-
-                // Configuracion del logger
-                Log.Logger = new LoggerConfiguration()
-                    .WriteTo.SQLite(
-                        sqliteDbPath: "Logs/Logs.db",
-                        tableName: "Logs",
-                        restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Information
-                    ).CreateLogger();
-                // Todo: Agregar Serilog: builder.Services.AddSerilog();
-                            
+                                .ConfigureRateLimiter(rateLimiting)
+                                .ContigureLogger();
 
                 // Add services to the container.
                 builder.Services.AddAuthorization();

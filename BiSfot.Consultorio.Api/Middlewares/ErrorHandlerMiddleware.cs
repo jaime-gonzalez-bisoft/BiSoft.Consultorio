@@ -19,13 +19,13 @@
             {
                 _logger.LogError(ex, "Argumento inválido");
                 context.Response.StatusCode = StatusCodes.Status400BadRequest;
-                await context.Response.WriteAsync(ex.Message);
+                await context.Response.WriteAsync("Argumento invalido: " + ex.Message);
             }
             catch (KeyNotFoundException ex)
             {
                 _logger.LogError(ex, "Registro no encontrado");
                 context.Response.StatusCode = StatusCodes.Status404NotFound;
-                await context.Response.WriteAsync("No se encontro el registro");
+                await context.Response.WriteAsync("Registro no encontrado: " + ex.Message);
             }
             catch (Exception ex)
             {

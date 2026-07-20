@@ -1,13 +1,18 @@
-﻿using BiSfot.Consultorio.Api.Helpers.HealthChecks;
+﻿using BiSfot.Consultorio.Api.DTOs.Configurations;
+using BiSfot.Consultorio.Api.Helpers.HealthChecks;
 using BiSoft.Consultorio.Aplicacion.Services;
 using BiSoft.Consultorio.Dominio.Repositories;
 using BiSoft.Consultorio.Dominio.Services;
 using BiSoft.Consultorio.Infraestructura.Contexts;
 using BiSoft.Consultorio.Infraestructura.Repositories.Consultorio;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
+using Microsoft.IdentityModel.Tokens;
+using Serilog;
 using System.Globalization;
+using System.Text;
 using System.Threading.RateLimiting;
 
 namespace BiSfot.Consultorio.Api.Extensions
@@ -62,7 +67,7 @@ namespace BiSfot.Consultorio.Api.Extensions
                     .AddCheck("Database", new DatabaseHealthCheck(connectionString), tags: ["ready"]);
             return services;
         }
-        public static IServiceCollection ConfigurarRateLimiter(this IServiceCollection services, int allowedRequestsPerMinute)
+        public static IServiceCollection ConfigureRateLimiter(this IServiceCollection services, int allowedRequestsPerMinute)
         {
             services.AddRateLimiter(config =>
             {
@@ -85,6 +90,38 @@ namespace BiSfot.Consultorio.Api.Extensions
                     options.QueueLimit = 0;
                 });
             });
+            return services;
+        }
+        public static IServiceCollection ContigureLogger(this IServiceCollection services)
+        {
+            Log.Logger = new LoggerConfiguration()
+                .WriteTo.SQLite(
+                    sqliteDbPath: "Logs/Logs.db",
+                    tableName: "Logs",
+                    restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Information
+                )
+                .WriteTo.Console()
+                .CreateLogger();
+            services.AddSerilog();
+            return services;
+        }
+        public static IServiceCollection ConfigureAuthentication(this IServiceCollection services, JwtConfiguration jwtConfiguration)
+        {
+            services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+                    .AddJwtBearer(options =>
+                    {
+                        options.TokenValidationParameters = new TokenValidationParameters
+                        {
+                            ValidateIssuer = true,
+                            ValidateAudience = true,
+                            ValidateLifetime = true,
+                            ValidateIssuerSigningKey = true,
+                            ValidIssuer = "your-issuer",
+                            ValidAudience = "your-audience",
+                            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("your-secret-key")),
+                            ClockSkew = TimeSpan.Zero
+                        };
+                    });
             return services;
         }
     }

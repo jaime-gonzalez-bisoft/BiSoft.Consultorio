@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BiSoft.Consultorio.Dominio.Validators;
+using System;
 
 namespace BiSoft.Consultorio.Dominio.Entidades
 {
@@ -11,12 +12,12 @@ namespace BiSoft.Consultorio.Dominio.Entidades
         public Sala(string nombre)
         {
             Id = Guid.NewGuid();
-            Nombre = nombre;
+            Nombre = nombre.ValidateEmptyOrWhitespace(nameof(Nombre));
             Status = true;
         }
         public void Actualizar(string nombre)
         {
-            Nombre = nombre;
+            Nombre = nombre.ValidateEmptyOrWhitespace(nameof(Nombre));
         }
         public void ActualizarStatus(bool status)
         {
