@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "/KTWuhRU2A0=",
+  "dgSpecHash": "hi47WWS9H1M=",
   "success": true,
-  "projectFilePath": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Aplicacion\\BiSoft.Consultorio.Aplicacion.csproj",
+  "projectFilePath": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Aplicacion\\BiSoft.Consultorio.Aplicacion.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\mapster\\10.0.10\\mapster.10.0.10.nupkg.sha512",
-    "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\mapster.core\\10.0.10\\mapster.core.10.0.10.nupkg.sha512",
-    "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512",
-    "C:\\Users\\jaime.gonzalez\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.9\\microsoft.extensions.logging.abstractions.10.0.9.nupkg.sha512"
+    "C:\\Users\\jaime\\.nuget\\packages\\mapster\\10.0.10\\mapster.10.0.10.nupkg.sha512",
+    "C:\\Users\\jaime\\.nuget\\packages\\mapster.core\\10.0.10\\mapster.core.10.0.10.nupkg.sha512",
+    "C:\\Users\\jaime\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512",
+    "C:\\Users\\jaime\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.9\\microsoft.extensions.logging.abstractions.10.0.9.nupkg.sha512"
   ],
   "logs": []
 }

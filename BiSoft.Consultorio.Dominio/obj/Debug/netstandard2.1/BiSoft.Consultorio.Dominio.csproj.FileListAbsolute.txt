@@ -9,3 +9,14 @@ C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\ob
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.pdb
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.csproj.AssemblyReference.cache
 C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.sourcelink.json
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\bin\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.deps.json
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\bin\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.dll
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\bin\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.pdb
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.csproj.AssemblyReference.cache
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.AssemblyInfoInputs.cache
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.AssemblyInfo.cs
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.sourcelink.json
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.dll
+C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\obj\Debug\netstandard2.1\BiSoft.Consultorio.Dominio.pdb

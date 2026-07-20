@@ -1,10 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\",
+  "WorkspaceRootPath": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|c:\\users\\jaime\\desktop\\bisoft.consultorio\\bisoft.consultorio.infraestructura\\repositories\\consultorio\\citarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|solutionrelative:bisoft.consultorio.infraestructura\\repositories\\consultorio\\citarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\middlewares\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\middlewares\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,14 +43,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ServiceExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "RelativeToolTip": "BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBMAAAAuAAAAAAAAAA==",
+              "Title": "CitaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\CitaRepository.cs",
+              "RelativeDocumentMoniker": "BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\CitaRepository.cs",
+              "ToolTip": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\CitaRepository.cs",
+              "RelativeToolTip": "BiSoft.Consultorio.Infraestructura\\Repositories\\Consultorio\\CitaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-17T23:40:42.458Z",
+              "WhenOpened": "2026-07-19T02:28:37.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Middlewares\\ErrorHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Middlewares\\ErrorHandlerMiddleware.cs",
+              "ToolTip": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Middlewares\\ErrorHandlerMiddleware.cs",
+              "RelativeToolTip": "BiSfot.Consultorio.Api\\Middlewares\\ErrorHandlerMiddleware.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T01:32:13.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Program.cs",
+              "RelativeToolTip": "BiSfot.Consultorio.Api\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-18T22:52:03.341Z",
               "EditorCaption": ""
             }
           ]

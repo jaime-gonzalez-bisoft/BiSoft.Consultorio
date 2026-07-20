@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = BiSoft.Consultorio.Dominio
-build_property.ProjectDir = C:\Users\jaime.gonzalez\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\
+build_property.ProjectDir = C:\Users\jaime\Desktop\BiSoft.Consultorio\BiSoft.Consultorio.Dominio\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false
