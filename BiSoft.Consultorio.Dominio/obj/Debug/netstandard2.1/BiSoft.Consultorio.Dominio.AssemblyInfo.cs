@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BiSoft.Consultorio.Dominio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b651c0bffb18bd2a3aba3bb9ee2f34a9701077b4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0eae5f77d78376282c7341be06004804883d5bb")]
 [assembly: System.Reflection.AssemblyProductAttribute("BiSoft.Consultorio.Dominio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BiSoft.Consultorio.Dominio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
