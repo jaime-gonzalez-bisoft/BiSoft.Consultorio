@@ -12,11 +12,11 @@ namespace BiSoft.Consultorio.Dominio.Entidades
         public string Password { get; private set; }
         public bool Status { get; private set; }
         private Usuario() { }
-        public Usuario(string nombre, string username, string password)
+        public Usuario(string nombre, string username, string passwordHash)
         {
             Nombre = nombre.ValidateEmptyOrWhitespace(nameof(Nombre));
             Username = username.ValidateEmptyOrWhitespace(nameof(Username));
-            Password = password.ValidatePassword(nameof(Password));
+            Password = passwordHash;
             Status = true;
         }
         public void ActualizarNombre(string nombre)

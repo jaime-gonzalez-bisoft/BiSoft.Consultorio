@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas - Consultorio CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="page-header">
+            <a class="back-link" href="index.html">← Volver al inicio</a>
+            <div>
+                <h1>Citas</h1>
+            </div>
+        </header>
+
+        <section class="card">
+            <form id="cita-form" class="crud-form">
+                <div class="field-group">
+                    <label for="cita-id">ID</label>
+                    <input id="cita-id" name="citaId" type="text" placeholder="ID de la cita">
+                </div>
+
+                <div class="field-group">
+                    <label for="cita-paciente-id">Paciente ID</label>
+                    <input id="cita-paciente-id" name="citapacienteId" type="text" placeholder="ID del paciente">
+                </div>
+
+                <div class="field-group">
+                    <label for="cita-doctor-id">Doctor ID</label>
+                    <input id="cita-doctor-id" name="citaDoctorId" type="text" placeholder="ID del doctor">
+                </div>
+
+                <div class="field-group">
+                    <label for="cita-sala-id">Sala ID</label>
+                    <input id="cita-sala-id" name="citasalaId" type="text" placeholder="ID de la sala">
+                </div>
+
+                <div class="field-group">
+                    <label for="cita-fecha">Fecha y hora</label>
+                    <input id="cita-fecha" name="citaFecha" type="datetime-local">
+                </div>
+
+                <div class="field-group">
+                    <label for="cita-motivo">Motivo</label>
+                    <input id="cita-motivo" name="citaMotive" type="text" placeholder="Motivo">
+                </div>
+
+                <div class="field-group">
+                    <label for="cita-diagnostico">Diagnóstico</label>
+                    <input id="cita-diagnostico" name="citaDiagnosis" type="text" placeholder="Diagnóstico">
+                </div>
+
+                <div class="button-row">
+                    <button type="button" data-action="register">Registrar cita</button>
+                    <button type="button" data-action="update-fecha">Editar fecha</button>
+                    <button type="button" data-action="update-sala">Editar sala</button>
+                </div>
+
+                <div class="button-row secondary">
+                    <button type="button" data-action="update-diagnostico">Editar diagnóstico</button>
+                    <button type="button" data-action="update-doctor">Editar doctor</button>
+                    <button type="button" data-action="delete">Eliminar cita</button>
+                </div>
+
+                <div class="button-row secondary">
+                    <button type="button" data-action="get">Obtener cita</button>
+                </div>
+            </form>
+            <pre id="cita-output">Esperando respuesta...</pre>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

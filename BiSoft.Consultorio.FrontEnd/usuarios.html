@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios - Consultorio CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="page-header">
+            <a class="back-link" href="index.html">← Volver al inicio</a>
+            <div>
+                <h1>Usuarios</h1>
+            </div>
+        </header>
+
+        <section class="card">
+            <form id="usuario-form" class="crud-form">
+                <div class="field-group">
+                    <label for="usuario-id">ID</label>
+                    <input id="usuario-id" name="usuarioId" type="text" placeholder="ID del usuario">
+                </div>
+
+                <div class="field-group">
+                    <label for="usuario-name">Nombre</label>
+                    <input id="usuario-name" name="usuarioName" type="text" placeholder="Nombre del usuario">
+                </div>
+
+                <div class="field-group">
+                    <label for="usuario-username">Username</label>
+                    <input id="usuario-username" name="usuarioUsername" type="text" placeholder="Username">
+                </div>
+
+                <div class="field-group">
+                    <label for="usuario-password">Password</label>
+                    <input id="usuario-password" name="usuarioPassword" type="text" placeholder="Password">
+                </div>
+
+                <div class="button-row">
+                    <button type="button" data-action="register">Registrar usuario</button>
+                    <button type="button" data-action="update-nombre">Editar nombre</button>
+                    <button type="button" data-action="update-username">Editar username</button>
+                </div>
+
+                <div class="button-row secondary">
+                    <button type="button" data-action="update-password">Editar passwprd</button>
+                    <button type="button" data-action="delete">Eliminar usuario</button>
+                    <button type="button" data-action="get">Obtener usuario</button>
+                </div>
+            </form>
+            <pre id="usuario-output">Esperando respuesta...</pre>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

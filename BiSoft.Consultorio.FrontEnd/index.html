@@ -10,160 +10,39 @@
 
 <body>
     <main class="container">
-        <h1>Consultorio CRUD</h1>
-
-        <section class="card">
+        <header class="page-header">
+            <a class="back-link" href="login.html" onclick="logout(); return true;">Cerrar sesión</a>
             <div>
+                <h1>Consultorio CRUD</h1>
+            </div>
+        </header>
+        <p class="intro-text">Selecciona un módulo para administrar sus registros.</p>
+
+        <section class="menu-grid">
+            <a class="menu-card" href="usuarios.html">
+                <h2>Usuarios</h2>
+                <p>Gestiona los usuarios de la plataforma.</p>
+            </a>
+
+            <a class="menu-card" href="doctores.html">
                 <h2>Doctores</h2>
-            </div>
+                <p>Gestiona los médicos del consultorio.</p>
+            </a>
 
-            <form id="doctor-form" class="crud-form">
-                <div class="field-group">
-                    <label for="doctor-id">ID</label>
-                    <input id="doctor-id" name="doctorId" type="text" placeholder="ID del doctor">
-                </div>
-
-                <div class="field-group">
-                    <label for="doctor-name">Nombre</label>
-                    <input id="doctor-name" name="doctorName" type="text" placeholder="Nombre del doctor">
-                </div>
-
-                <div class="field-group">
-                    <label for="doctor-specialty">Especialidad</label>
-                    <input id="doctor-specialty" name="doctorSpecialty" type="text" placeholder="Especialidad">
-                </div>
-
-                <div class="button-row">
-                    <button type="button" data-action="register">Registrar doctor</button>
-                    <button type="button" data-action="update">Editar doctor</button>
-                </div>
-
-                <div class="button-row secondary">
-                    <button type="button" data-action="delete">Eliminar doctor</button>
-                    <button type="button" data-action="get">Obtener doctor</button>
-                </div>
-            </form>
-            <pre id="doctor-output">Esperando respuesta...</pre>
-        </section>
-
-        <section class="card">
-            <div>
+            <a class="menu-card" href="pacientes.html">
                 <h2>Pacientes</h2>
-            </div>
+                <p>Administra la información de los pacientes.</p>
+            </a>
 
-            <form id="paciente-form" class="crud-form">
-                <div class="field-group">
-                    <label for="paciente-id">ID</label>
-                    <input id="paciente-id" name="pacienteId" type="text" placeholder="ID del paciente">
-                </div>
-
-                <div class="field-group">
-                    <label for="paciente-name">Nombre</label>
-                    <input id="paciente-name" name="pacienteName" type="text" placeholder="Nombre del paciente">
-                </div>
-
-                <div class="button-row">
-                    <button type="button" data-action="register">Registrar paciente</button>
-                    <button type="button" data-action="update">Editar paciente</button>
-                </div>
-
-                <div class="button-row secondary">
-                    <button type="button" data-action="delete">Eliminar paciente</button>
-                    <button type="button" data-action="get">Obtener paciente</button>
-                </div>
-            </form>
-            <pre id="paciente-output">Esperando respuesta...</pre>
-        </section>
-
-        <section class="card">
-            <div>
+            <a class="menu-card" href="salas.html">
                 <h2>Salas</h2>
-            </div>
+                <p>Controla las salas disponibles.</p>
+            </a>
 
-            <form id="sala-form" class="crud-form">
-                <div class="field-group">
-                    <label for="sala-id">ID</label>
-                    <input id="sala-id" name="salaId" type="text" placeholder="ID de la sala">
-                </div>
-
-                <div class="field-group">
-                    <label for="sala-name">Nombre</label>
-                    <input id="sala-name" name="salaName" type="text" placeholder="Nombre de la sala">
-                </div>
-
-                <div class="button-row">
-                    <button type="button" data-action="register">Registrar sala</button>
-                    <button type="button" data-action="update">Editar sala</button>
-                </div>
-
-                <div class="button-row secondary">
-                    <button type="button" data-action="delete">Eliminar sala</button>
-                    <button type="button" data-action="get">Obtener sala</button>
-                </div>
-            </form>
-            <pre id="sala-output">Esperando respuesta...</pre>
-        </section>
-
-        <section class="card">
-            <div>
+            <a class="menu-card" href="citas.html">
                 <h2>Citas</h2>
-            </div>
-
-            <form id="cita-form" class="crud-form">
-                <div class="field-group">
-                    <label for="cita-id">ID</label>
-                    <input id="cita-id" name="citaId" type="text" placeholder="ID de la cita">
-                </div>
-
-                <div class="field-group">
-                    <label for="cita-paciente-id">Paciente ID</label>
-                    <input id="cita-paciente-id" name="citapacienteId" type="text"
-                        placeholder="ID del paciente">
-                </div>
-
-                <div class="field-group">
-                    <label for="cita-doctor-id">Doctor ID</label>
-                    <input id="cita-doctor-id" name="citaDoctorId" type="text"
-                        placeholder="ID del doctor">
-                </div>
-
-                <div class="field-group">
-                    <label for="cita-sala-id">Sala ID</label>
-                    <input id="cita-sala-id" name="citasalaId" type="text" placeholder="ID de la sala">
-                </div>
-
-                <div class="field-group">
-                    <label for="cita-fecha">Fecha y hora</label>
-                    <input id="cita-fecha" name="citaFecha" type="datetime-local">
-                </div>
-
-                <div class="field-group">
-                    <label for="cita-motivo">Motivo</label>
-                    <input id="cita-motivo" name="citaMotive" type="text" placeholder="Motivo">
-                </div>
-
-                <div class="field-group">
-                    <label for="cita-diagnostico">Diagnóstico</label>
-                    <input id="cita-diagnostico" name="citaDiagnosis" type="text" placeholder="Diagnóstico">
-                </div>
-
-                <div class="button-row">
-                    <button type="button" data-action="register">Registrar cita</button>
-                    <button type="button" data-action="update-fecha">Editar fecha</button>
-                    <button type="button" data-action="update-sala">Editar sala</button>
-                </div>
-
-                <div class="button-row secondary">
-                    <button type="button" data-action="update-diagnostico">Editar diagnóstico</button>
-                    <button type="button" data-action="update-doctor">Editar doctor</button>
-                    <button type="button" data-action="delete">Eliminar cita</button>
-                </div>
-
-                <div class="button-row secondary">
-                    <button type="button" data-action="get">Obtener cita</button>
-                </div>
-            </form>
-            <pre id="cita-output">Esperando respuesta...</pre>
+                <p>Organiza las citas y sus cambios.</p>
+            </a>
         </section>
     </main>
     <script src="app.js"></script>

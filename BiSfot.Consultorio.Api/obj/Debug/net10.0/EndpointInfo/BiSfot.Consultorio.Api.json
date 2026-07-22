@@ -892,6 +892,9 @@
               }
             }
           },
+          "401": {
+            "description": "Unauthorized"
+          },
           "400": {
             "description": "Solicitud incorrecta"
           },

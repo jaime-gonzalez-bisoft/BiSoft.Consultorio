@@ -1,7 +1,7 @@
 [
   {
     "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Security.Login\u002B\u003C\u003Ec",
-    "Method": "\u003CMapLogin\u003Eb__3_0",
+    "Method": "\u003CMapLogin\u003Eb__1_0",
     "RelativePath": "api/auth/login",
     "HttpMethod": "POST",
     "IsController": false,
@@ -20,6 +20,11 @@
           "application/json"
         ],
         "StatusCode": 200
+      },
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 401
       }
     ],
     "Tags": [

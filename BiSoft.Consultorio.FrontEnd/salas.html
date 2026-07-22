@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salas - Consultorio CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="page-header">
+            <a class="back-link" href="index.html">← Volver al inicio</a>
+            <div>
+                <h1>Salas</h1>
+            </div>
+        </header>
+
+        <section class="card">
+            <form id="sala-form" class="crud-form">
+                <div class="field-group">
+                    <label for="sala-id">ID</label>
+                    <input id="sala-id" name="salaId" type="text" placeholder="ID de la sala">
+                </div>
+
+                <div class="field-group">
+                    <label for="sala-name">Nombre</label>
+                    <input id="sala-name" name="salaName" type="text" placeholder="Nombre de la sala">
+                </div>
+
+                <div class="button-row">
+                    <button type="button" data-action="register">Registrar sala</button>
+                    <button type="button" data-action="update">Editar sala</button>
+                </div>
+
+                <div class="button-row secondary">
+                    <button type="button" data-action="delete">Eliminar sala</button>
+                    <button type="button" data-action="get">Obtener sala</button>
+                </div>
+            </form>
+            <pre id="sala-output">Esperando respuesta...</pre>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

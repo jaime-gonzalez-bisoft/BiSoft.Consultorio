@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctores - Consultorio CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="page-header">
+            <a class="back-link" href="index.html">← Volver al inicio</a>
+            <div>
+                <h1>Doctores</h1>
+            </div>
+        </header>
+
+        <section class="card">
+            <form id="doctor-form" class="crud-form">
+                <div class="field-group">
+                    <label for="doctor-id">ID</label>
+                    <input id="doctor-id" name="doctorId" type="text" placeholder="ID del doctor">
+                </div>
+
+                <div class="field-group">
+                    <label for="doctor-name">Nombre</label>
+                    <input id="doctor-name" name="doctorName" type="text" placeholder="Nombre del doctor">
+                </div>
+
+                <div class="field-group">
+                    <label for="doctor-specialty">Especialidad</label>
+                    <input id="doctor-specialty" name="doctorSpecialty" type="text" placeholder="Especialidad">
+                </div>
+
+                <div class="button-row">
+                    <button type="button" data-action="register">Registrar doctor</button>
+                    <button type="button" data-action="update">Editar doctor</button>
+                </div>
+
+                <div class="button-row secondary">
+                    <button type="button" data-action="delete">Eliminar doctor</button>
+                    <button type="button" data-action="get">Obtener doctor</button>
+                </div>
+            </form>
+            <pre id="doctor-output">Esperando respuesta...</pre>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

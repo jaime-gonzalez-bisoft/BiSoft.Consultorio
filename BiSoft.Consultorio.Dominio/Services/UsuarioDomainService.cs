@@ -1,7 +1,8 @@
 ﻿
-using BiSoft.Consultorio.Dominio.Security;
 using BiSoft.Consultorio.Dominio.Entidades;
 using BiSoft.Consultorio.Dominio.Repositories;
+using BiSoft.Consultorio.Dominio.Security;
+using BiSoft.Consultorio.Dominio.Validators.Reglas;
 using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
@@ -24,6 +25,7 @@ namespace BiSoft.Consultorio.Dominio.Services
         }
         public async Task<Usuario> RegistrarUsuario(string nombre, string username, string password)
         {
+            password.ValidatePassword(nameof(password));
             if (await _usuarioRepository.ExisteUsername(username))
             {
                 throw new InvalidOperationException(
@@ -33,7 +35,6 @@ namespace BiSoft.Consultorio.Dominio.Services
             var usuario = new Usuario(nombre, username, passwordHash);
             await _usuarioRepository.RegistrarUsuario(usuario);
             await _usuarioRepository.GuardarCambios();
-            _logger.LogInformation("Usuario registrado: {UsuarioNombre}", usuario.Nombre);
             return usuario;
         }
         public async Task<Usuario> ActualizarNombre(Guid usuarioId, string nombre)
