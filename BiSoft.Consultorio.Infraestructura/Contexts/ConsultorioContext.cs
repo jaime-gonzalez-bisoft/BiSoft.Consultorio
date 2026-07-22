@@ -1,9 +1,6 @@
 ﻿using BiSoft.Consultorio.Dominio.Entidades;
 using BiSoft.Consultorio.Infraestructura.Mapping.Consultorio.Sqlite;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace BiSoft.Consultorio.Infraestructura.Contexts
 {

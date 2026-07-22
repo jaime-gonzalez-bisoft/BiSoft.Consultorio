@@ -14,17 +14,18 @@ namespace BiSfot.Consultorio.Api
             try
             {
                 var builder = WebApplication.CreateBuilder(args);
-                var rateLimiting = builder.Configuration.GetValue<int>("RateLimiting");
-                var connectionString = builder.Configuration["DatabaseConnections:Consultorio:ConnectionString"];
+                var configuration = builder.Configuration.GetGeneralConfigurations();
 
                 // Inyeccion de servicios
+                builder.Services.AddSingleton(configuration.JWT);
                 builder.Services.InyectarServicios()
-                                .InyectarContextos(connectionString)
+                                .InyectarContextos(configuration.ConsultorioConnectionString, configuration.UsuarioConnectionString)
                                 .ConfigurarSwagger()
                                 .ConfigurarCors()
-                                .ConfigurarHealthChecks(connectionString)
-                                .ConfigureRateLimiter(rateLimiting)
-                                .ContigureLogger();
+                                .ConfigurarHealthChecks(configuration.ConsultorioConnectionString)
+                                .ConfigureRateLimiter(configuration.RateLimit)
+                                .ContigureLogger()
+                                .ConfigureAuthentication(configuration.JWT);
 
                 // Add services to the container.
                 builder.Services.AddAuthorization();
@@ -34,30 +35,32 @@ namespace BiSfot.Consultorio.Api
 
                 var app = builder.Build();
 
+                // CORS
+                app.UseCors(CORS_POLICY_NAME);
+
+                app.UseRateLimiter();
+
+                app.UseAuthentication();
+
+                app.UseAuthorization();
+
+                app.UseMiddleware<ErrorHandlerMiddleware>();
+
                 // Configure the HTTP request pipeline.
                 if (app.Environment.IsDevelopment())
                 {
                     app.MapOpenApi();
                 }
 
-                app.UseMiddleware<ErrorHandlerMiddleware>();
-
                 app.UseHttpsRedirection();
-
-                app.UseAuthorization();
 
                 app.AddHealthChecks(RATE_LIMITER_POLICY_NAME);
 
                 app.MapEndpoints();
-                               
+
                 // OpenApi
                 app.UseSwagger();
                 app.UseSwaggerUI();
-
-                // CORS
-                app.UseCors(CORS_POLICY_NAME);
-
-                app.UseRateLimiter();
 
                 app.Run();
             }

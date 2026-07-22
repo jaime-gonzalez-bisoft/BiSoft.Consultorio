@@ -1,25 +1,36 @@
 {
   "Version": 1,
-<<<<<<< HEAD
   "WorkspaceRootPath": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\endpoints\\usuarios\\registrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\endpoints\\usuarios\\registrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C0BFB1B7-8D64-68BD-191E-9927C65E9C0E}|BiSoft.Consultorio.Dominio\\BiSoft.Consultorio.Dominio.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.dominio\\entidades\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0BFB1B7-8D64-68BD-191E-9927C65E9C0E}|BiSoft.Consultorio.Dominio\\BiSoft.Consultorio.Dominio.csproj|solutionrelative:bisoft.consultorio.dominio\\entidades\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.infraestructura\\mapping\\seguridad\\sqlite\\usuariosqliteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|solutionrelative:bisoft.consultorio.infraestructura\\mapping\\seguridad\\sqlite\\usuariosqliteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.infraestructura\\contexts\\usuariocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|solutionrelative:bisoft.consultorio.infraestructura\\contexts\\usuariocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisoft.consultorio.infraestructura\\repositories\\security\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B7BB00-5698-4C76-9F29-C585F9540FE1}|BiSoft.Consultorio.Infraestructura\\BiSoft.Consultorio.Infraestructura.csproj|solutionrelative:bisoft.consultorio.infraestructura\\repositories\\security\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|c:\\users\\jaime.gonzalez\\desktop\\bisoft.consultorio\\bisfot.consultorio.api\\endpoints\\security\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B558AE37-477E-485E-AECB-4F87DEA6AB1E}|BiSfot.Consultorio.Api\\BiSfot.Consultorio.Api.csproj|solutionrelative:bisfot.consultorio.api\\endpoints\\security\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
-=======
-  "WorkspaceRootPath": "C:\\Users\\jaime\\Desktop\\BiSoft.Consultorio\\",
-  "Documents": [],
->>>>>>> 152e2d2a08b194537421fdeed6ef7500da1ac548
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -27,8 +38,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 193,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 6,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Endpoints\\Security\\Login.cs",
+              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Endpoints\\Security\\Login.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Endpoints\\Security\\Login.cs",
+              "RelativeToolTip": "BiSfot.Consultorio.Api\\Endpoints\\Security\\Login.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA3wCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T19:30:09.507Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -44,19 +69,35 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-<<<<<<< HEAD
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ServiceExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "RelativeToolTip": "BiSfot.Consultorio.Api\\Extensions\\ServiceExtensions.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAewGYAAAAiAAAAAAAAAA==",
+              "Title": "RegistrarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Endpoints\\Usuarios\\RegistrarUsuario.cs",
+              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Endpoints\\Usuarios\\RegistrarUsuario.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Endpoints\\Usuarios\\RegistrarUsuario.cs",
+              "RelativeToolTip": "BiSfot.Consultorio.Api\\Endpoints\\Usuarios\\RegistrarUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T15:34:02.044Z",
+              "WhenOpened": "2026-07-21T23:58:44.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\appsettings.json",
+              "RelativeToolTip": "BiSfot.Consultorio.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-21T23:56:21.808Z",
               "EditorCaption": ""
             },
             {
@@ -67,29 +108,49 @@
               "RelativeDocumentMoniker": "BiSfot.Consultorio.Api\\Program.cs",
               "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSfot.Consultorio.Api\\Program.cs",
               "RelativeToolTip": "BiSfot.Consultorio.Api\\Program.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAABhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T15:32:25.819Z",
+              "WhenOpened": "2026-07-21T23:52:49.26Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Cita.cs",
-              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Dominio\\Entidades\\Cita.cs",
-              "RelativeDocumentMoniker": "BiSoft.Consultorio.Dominio\\Entidades\\Cita.cs",
-              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Dominio\\Entidades\\Cita.cs",
-              "RelativeToolTip": "BiSoft.Consultorio.Dominio\\Entidades\\Cita.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAewBAAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "UsuarioSqliteConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Mapping\\Seguridad\\Sqlite\\UsuarioSqliteConfiguration.cs",
+              "RelativeDocumentMoniker": "BiSoft.Consultorio.Infraestructura\\Mapping\\Seguridad\\Sqlite\\UsuarioSqliteConfiguration.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Mapping\\Seguridad\\Sqlite\\UsuarioSqliteConfiguration.cs",
+              "RelativeToolTip": "BiSoft.Consultorio.Infraestructura\\Mapping\\Seguridad\\Sqlite\\UsuarioSqliteConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswCkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T15:24:38.211Z",
+              "WhenOpened": "2026-07-21T23:49:03.984Z",
               "EditorCaption": ""
-=======
->>>>>>> 152e2d2a08b194537421fdeed6ef7500da1ac548
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioContext.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Contexts\\UsuarioContext.cs",
+              "RelativeDocumentMoniker": "BiSoft.Consultorio.Infraestructura\\Contexts\\UsuarioContext.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Contexts\\UsuarioContext.cs",
+              "RelativeToolTip": "BiSoft.Consultorio.Infraestructura\\Contexts\\UsuarioContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T23:48:30.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Repositories\\Security\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "BiSoft.Consultorio.Infraestructura\\Repositories\\Security\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\jaime.gonzalez\\Desktop\\BiSoft.Consultorio\\BiSoft.Consultorio.Infraestructura\\Repositories\\Security\\UsuarioRepository.cs",
+              "RelativeToolTip": "BiSoft.Consultorio.Infraestructura\\Repositories\\Security\\UsuarioRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA8wCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T23:46:15.918Z",
+              "EditorCaption": ""
             }
           ]
         }

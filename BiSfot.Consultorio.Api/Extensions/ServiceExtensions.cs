@@ -1,10 +1,12 @@
 ﻿using BiSfot.Consultorio.Api.DTOs.Configurations;
 using BiSfot.Consultorio.Api.Helpers.HealthChecks;
+using BiSoft.Consultorio.Dominio.Security;
 using BiSoft.Consultorio.Aplicacion.Services;
 using BiSoft.Consultorio.Dominio.Repositories;
 using BiSoft.Consultorio.Dominio.Services;
 using BiSoft.Consultorio.Infraestructura.Contexts;
 using BiSoft.Consultorio.Infraestructura.Repositories.Consultorio;
+using BiSoft.Consultorio.Infraestructura.Repositories.Security;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.EntityFrameworkCore;
@@ -24,23 +26,33 @@ namespace BiSfot.Consultorio.Api.Extensions
             services.AddScoped<SalaService>();
             services.AddScoped<CitaService>();
             services.AddScoped<DoctorService>();
+            services.AddScoped<UsuarioService>();
             services.AddScoped<PacienteService>();
+
+            services.AddScoped<PasswordService>();
+
             services.AddScoped<SalaDomainService>();
             services.AddScoped<CitaDomainService>();
             services.AddScoped<DoctorDomainService>();
+            services.AddScoped<UsuarioDomainService>();
             services.AddScoped<PacienteDomainService>();
+
             services.AddScoped<CitaAvailabilityValidator>();
+
             services.AddScoped<ISalaRepository, SalaRepository>();
             services.AddScoped<ICitaRepository, CitaRepository>();
             services.AddScoped<IDoctorRepository, DoctorRepository>();
+            services.AddScoped<IUsuarioRepository, UsuarioRepository>();
             services.AddScoped<IPacienteRepository, PacienteRepository>();
             return services;
         }
-        public static IServiceCollection InyectarContextos(this IServiceCollection services, string connectionString)
+        public static IServiceCollection InyectarContextos(this IServiceCollection services, string consultorioConnectionString, string usuarioConnectionString)
         {
-            services.AddDbContext<ConsultorioContext>(options => options.UseSqlite(connectionString));
+            services.AddDbContext<ConsultorioContext>(options => options.UseSqlite(consultorioConnectionString));
+            services.AddDbContext<UsuarioContext>(options => options.UseSqlite(usuarioConnectionString));
             return services;
         }
+
         public static IServiceCollection ConfigurarSwagger(this IServiceCollection services)
         {
             services.AddEndpointsApiExplorer();
@@ -116,9 +128,9 @@ namespace BiSfot.Consultorio.Api.Extensions
                             ValidateAudience = true,
                             ValidateLifetime = true,
                             ValidateIssuerSigningKey = true,
-                            ValidIssuer = "your-issuer",
-                            ValidAudience = "your-audience",
-                            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("your-secret-key")),
+                            ValidIssuer = jwtConfiguration.Issuer,
+                            ValidAudience = jwtConfiguration.Audience,
+                            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtConfiguration.SecretKey)),
                             ClockSkew = TimeSpan.Zero
                         };
                     });

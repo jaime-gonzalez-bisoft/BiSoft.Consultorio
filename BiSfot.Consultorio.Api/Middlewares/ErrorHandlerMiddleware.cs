@@ -19,19 +19,37 @@
             {
                 _logger.LogError(ex, "Argumento inválido");
                 context.Response.StatusCode = StatusCodes.Status400BadRequest;
-                await context.Response.WriteAsync("Argumento invalido: " + ex.Message);
+                context.Response.ContentType = "application/json";
+                await context.Response.WriteAsJsonAsync(new
+                {
+                    status = context.Response.StatusCode,
+                    error = "Argumento inválido",
+                    message = ex.Message
+                });
             }
             catch (KeyNotFoundException ex)
             {
                 _logger.LogError(ex, "Registro no encontrado");
                 context.Response.StatusCode = StatusCodes.Status404NotFound;
-                await context.Response.WriteAsync("Registro no encontrado: " + ex.Message);
+                context.Response.ContentType = "application/json";
+                await context.Response.WriteAsJsonAsync(new
+                {
+                    status = context.Response.StatusCode,
+                    error = "Registro no encontrado",
+                    message = ex.Message
+                });
             }
             catch (Exception ex)
             {
-                _logger.LogError(ex, "Error Interno");
+                _logger.LogError(ex, "Error interno");
                 context.Response.StatusCode = StatusCodes.Status500InternalServerError;
-                await context.Response.WriteAsync("Error Interno");
+                context.Response.ContentType = "application/json";
+                await context.Response.WriteAsJsonAsync(new
+                {
+                    status = context.Response.StatusCode,
+                    error = "Error interno",
+                    message = "Ocurrió un error inesperado."
+                });
             }
         }
     }

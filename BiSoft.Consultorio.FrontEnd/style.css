@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+}
+
+.card {
+    border: 1px solid #000000;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.field-group {
+    margin-bottom: 10px;
+}
+
+input {
+    display: block;
+    width: 570px;
+}
+
+.button-row {
+    display: flex;
+    width: 100%;
+}
+
+.button-row button {
+    flex: 1;
+    margin: 5px;
+    white-space: nowrap;
+}
+
+.login-container {
+    width: 400px;
+    margin: 100px auto;
+}
+
+.login-card {
+    border: 1px solid #000000;
+    padding: 10px;
+}
+
+.login-card input {
+    width: 370px;
+}
+
+.login-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.register-container {
+    width: 400px;
+    margin: 100px auto;
+}
+
+.register-card {
+    border: 1px solid #000000;
+    padding: 10px;
+}
+
+.register-card input {
+    width: 370px;
+}
+
+.register-button {
+    width: 100%;
+    margin-top: 10px;
+}

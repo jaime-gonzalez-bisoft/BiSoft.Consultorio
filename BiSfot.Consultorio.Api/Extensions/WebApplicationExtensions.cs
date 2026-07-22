@@ -1,6 +1,8 @@
 ﻿using BiSfot.Consultorio.Api.Endpoints.Citas;
 using BiSfot.Consultorio.Api.Endpoints.Doctores;
 using BiSfot.Consultorio.Api.Endpoints.Salas;
+using BiSfot.Consultorio.Api.Endpoints.Security;
+using BiSfot.Consultorio.Api.Endpoints.Usuarios;
 using Microsoft.OpenApi;
 
 namespace BiSfot.Consultorio.Api.Extensions
@@ -9,11 +11,13 @@ namespace BiSfot.Consultorio.Api.Extensions
     {
         public static WebApplication MapEndpoints(this WebApplication app)
         {
-            var apiEndpoints = app.MapGroup("api").RequireRateLimiting(Program.RATE_LIMITER_POLICY_NAME); ;
+            var apiEndpoints = app.MapGroup("api").RequireRateLimiting(Program.RATE_LIMITER_POLICY_NAME).RequireAuthorization();
             apiEndpoints.MapDoctoresEndpoints();
             apiEndpoints.MapPacientesEndpoints();
             apiEndpoints.MapSalasEndpoints();
             apiEndpoints.MapCitasEndpoints();
+            apiEndpoints.MapSecurityEndpoints();
+            apiEndpoints.MapUsuariosEndpoints();
             apiEndpoints.AddOpenApi();
             return app;
         }

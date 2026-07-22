@@ -1,5 +1,35 @@
 [
   {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Security.Login\u002B\u003C\u003Ec",
+    "Method": "\u003CMapLogin\u003Eb__3_0",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Security.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSfot.Consultorio.Api.DTOs.Security.LoginResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Seguridad"
+    ],
+    "EndpointName": "Login",
+    "Description": "Permite iniciar sesion.",
+    "Summary": "Login"
+  },
+  {
     "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Citas.RegistrarCita\u002B\u003C\u003Ec",
     "Method": "\u003CMapRegistrarCita\u003Eb__1_0",
     "RelativePath": "api/citas/",
@@ -603,5 +633,200 @@
     "EndpointName": "Eliminar Sala",
     "Description": "Elimina una sala existente por su ID",
     "Summary": "Eliminar Sala"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Usuarios.RegistrarUsuario\u002B\u003C\u003Ec",
+    "Method": "\u003CMapRegistrarUsuario\u003Eb__1_0",
+    "RelativePath": "api/usuarios/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Security.RegistrarUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Usuario.RegistrarUsuarioResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 201
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ],
+    "EndpointName": "Registrar Usuario",
+    "Description": "Registra un nuevo usuario en el sistema.",
+    "Summary": "Registrar Usuario"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Usuarios.ConsultarUsuario\u002B\u003C\u003Ec",
+    "Method": "\u003CMapConsultarUsuario\u003Eb__1_0",
+    "RelativePath": "api/usuarios/{usuarioId}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuarioId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Usuario.ConsultarUsuarioResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ],
+    "EndpointName": "Consultar Usuario",
+    "Description": "Consulta la informacion de un usuario por su ID",
+    "Summary": "Consultar Usuario"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Usuarios.EliminarUsuario\u002B\u003C\u003Ec",
+    "Method": "\u003CMapEliminarUsuario\u003Eb__1_0",
+    "RelativePath": "api/usuarios/{usuarioId}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuarioId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Usuario.EliminarUsuarioResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 204
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ],
+    "EndpointName": "Eliminar Usuario",
+    "Description": "Elimina un usuario existente por su ID",
+    "Summary": "Eliminar Usuario"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Usuarios.ActualizarNombreUsuario\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarNombre\u003Eb__1_0",
+    "RelativePath": "api/usuarios/{usuarioId}/nombre",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuarioId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Security.ActualizarNombreRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Usuario.ActualizarNombreUsuarioResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ],
+    "EndpointName": "Actualizar Nombre Usuario",
+    "Description": "Actualiza el nombre de un usuario existente.",
+    "Summary": "Actualizar Nombre Usuario"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Usuarios.ActualizarPassword\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarPassword\u003Eb__1_0",
+    "RelativePath": "api/usuarios/{usuarioId}/password",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuarioId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Security.ActualizarPasswordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Usuario.ActualizarPasswordUsuarioResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ],
+    "EndpointName": "Actualizar Password Usuario",
+    "Description": "Actualiza la contrase\u00F1a de un usuario existente.",
+    "Summary": "Actualizar Password Usuario"
+  },
+  {
+    "ContainingType": "BiSfot.Consultorio.Api.Endpoints.Usuarios.ActualizarUsername\u002B\u003C\u003Ec",
+    "Method": "\u003CMapActualizarUsername\u003Eb__1_0",
+    "RelativePath": "api/usuarios/{usuarioId}/username",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuarioId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BiSfot.Consultorio.Api.DTOs.Security.ActualizarUsernameRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BiSoft.Consultorio.Aplicacion.DTOs.Usuario.ActualizarUsernameUsuarioResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ],
+    "EndpointName": "Actualizar Username Usuario",
+    "Description": "Actualiza el username de un usuario existente.",
+    "Summary": "Actualizar Username Usuario"
   }
 ]
